@@ -72,7 +72,6 @@ Abra e execute [svd_newton.ipynb](svd_newton.ipynb) de cima para baixo (todas as
 ├── README_PT.md                  # Documentação do projeto (Português)
 ├── AI_REPORT.md                  # Relatório de Transparência e Metodologia de IA (Inglês)
 ├── RELATORIO_IA.md               # Relatório de Transparência e Metodologia de IA (Português)
-├── Trabalho_Conexoes_CN2.pdf     # Enunciado oficial do trabalho
 └── .gitignore                    # Exclui arquivos temporários de Python/Jupyter/SO/LaTeX
 ```
 
