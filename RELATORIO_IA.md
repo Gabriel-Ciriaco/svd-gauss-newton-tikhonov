@@ -1,7 +1,7 @@
 > 🌐 **Language / Idioma:** [English Version (AI_REPORT.md)](AI_REPORT.md) | **Português (Brasil)**
 
 # Relatório Técnico de Transparência e Uso de Inteligência Artificial
-**Disciplina:** Cálculo Numérico 2 / Cálculo Numérico Avançado (`MAT019DMC8M`)  
+**Disciplina:** Cálculo Numérico Avançado (`MAT019DMC8M`)  
 **Instituição:** Universidade Estadual Paulista (UNESP)  
 **Projeto:** A SVD como Raio-X e Estabilizador do Método de Newton (Gauss–Newton e Regularização de Tikhonov)  
 **Autor:** Gabriel C. de Carvalho (`Gabriel-Ciriaco`)

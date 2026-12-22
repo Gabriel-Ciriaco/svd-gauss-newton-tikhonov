@@ -1,7 +1,7 @@
 > 🌐 **Language / Idioma:** **English** | [Versão em Português (RELATORIO_IA.md)](RELATORIO_IA.md)
 
 # Technical Report: Transparency and Use of Artificial Intelligence
-**Course:** Numerical Calculus 2 / Advanced Numerical Calculus (`MAT019DMC8M`)  
+**Course:** Advanced Numerical Calculus (`MAT019DMC8M`)  
 **Institution:** São Paulo State University (UNESP)  
 **Project:** SVD as an X-Ray and Stabilizer for Newton's Method (Gauss–Newton & Tikhonov Regularization)  
 **Author:** Gabriel C. de Carvalho (`Gabriel-Ciriaco`)
